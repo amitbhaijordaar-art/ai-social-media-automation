@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "title": "बादल की सैर",
+  "showTitle": true,
+  "scenes": [
+    {
+      "seconds": 4,
+      "background": "meadow",
+      "camera": {"shot": "wide", "focus": "kittu", "move": "push"},
+      "actors": [
+        {"name": "kittu", "action": "wave", "mood": "curious", "x": 220, "y": 400, "size": 0.9, "look": "right"}
+      ],
+      "speaker": "kittu",
+      "lines": ["बादल कहाँ चले?"],
+      "subtitles": true,
+      "effect": "none"
+    },
+    {
+      "seconds": 4,
+      "background": "sky",
+      "camera": {"shot": "medium", "focus": "blanket", "move": "pull"},
+      "actors": [
+        {"name": "blanket", "action": "fly", "mood": "happy", "x": 180, "y": 410, "toX": 340, "toY": 350, "size": 1, "look": "left"}
+      ],
+      "speaker": "blanket",
+      "lines": ["चलो, उनसे ही पूछें!"],
+      "subtitles": true,
+      "effect": "whoosh"
+    }
+  ]
+}
