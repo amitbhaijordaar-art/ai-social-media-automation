@@ -1,0 +1,609 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "version": {
+      "type": "number",
+      "const": 1
+    },
+    "characters": {
+      "type": "object",
+      "properties": {
+        "kittu": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "blanket": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "mummy": {
+          "type": "string",
+          "maxLength": 120
+        }
+      },
+      "required": [
+        "kittu",
+        "blanket",
+        "mummy"
+      ],
+      "additionalProperties": false
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60,
+      "pattern": "^[\\u0900-\\u097fA-Za-z0-9 ,?!….—-]+$"
+    },
+    "showTitle": {
+      "type": "boolean"
+    },
+    "scenes": {
+      "minItems": 1,
+      "maxItems": 30,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "direction": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 180
+          },
+          "seconds": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 15,
+            "multipleOf": 0.25
+          },
+          "background": {
+            "type": "string",
+            "enum": [
+              "winterRoom",
+              "routerWall",
+              "bedroom",
+              "meadow",
+              "forest",
+              "beach",
+              "sky",
+              "night"
+            ]
+          },
+          "camera": {
+            "type": "object",
+            "properties": {
+              "shot": {
+                "type": "string",
+                "enum": [
+                  "wide",
+                  "medium",
+                  "close"
+                ]
+              },
+              "focus": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "enum": [
+                      "kittu",
+                      "blanket",
+                      "star",
+                      "moon",
+                      "mummy"
+                    ]
+                  },
+                  {
+                    "type": "string",
+                    "const": "center"
+                  }
+                ]
+              },
+              "move": {
+                "type": "string",
+                "enum": [
+                  "still",
+                  "push",
+                  "pull",
+                  "left",
+                  "right"
+                ]
+              }
+            },
+            "required": [
+              "shot",
+              "focus",
+              "move"
+            ],
+            "additionalProperties": false
+          },
+          "actors": {
+            "minItems": 1,
+            "maxItems": 4,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "enum": [
+                    "kittu",
+                    "blanket",
+                    "star",
+                    "moon",
+                    "mummy"
+                  ]
+                },
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "idle",
+                    "wave",
+                    "jump",
+                    "dance",
+                    "sneeze",
+                    "laugh",
+                    "sleep",
+                    "nod",
+                    "fly",
+                    "walk",
+                    "struggle",
+                    "hold",
+                    "enterBag",
+                    "lowBattery",
+                    "switchOff",
+                    "offline"
+                  ]
+                },
+                "mood": {
+                  "type": "string",
+                  "enum": [
+                    "happy",
+                    "curious",
+                    "surprised",
+                    "sad",
+                    "worried",
+                    "sleepy",
+                    "excited"
+                  ]
+                },
+                "x": {
+                  "type": "number",
+                  "minimum": 65,
+                  "maximum": 475
+                },
+                "y": {
+                  "type": "number",
+                  "minimum": 135,
+                  "maximum": 675
+                },
+                "toX": {
+                  "type": "number",
+                  "minimum": 65,
+                  "maximum": 475
+                },
+                "toY": {
+                  "type": "number",
+                  "minimum": 135,
+                  "maximum": 675
+                },
+                "size": {
+                  "type": "number",
+                  "minimum": 0.35,
+                  "maximum": 1.5
+                },
+                "look": {
+                  "type": "string",
+                  "enum": [
+                    "left",
+                    "right",
+                    "front"
+                  ]
+                }
+              },
+              "required": [
+                "name",
+                "action",
+                "mood",
+                "x",
+                "y",
+                "size",
+                "look"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "speaker": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "kittu",
+                  "blanket",
+                  "star",
+                  "moon",
+                  "mummy"
+                ]
+              },
+              {
+                "type": "string",
+                "const": "narrator"
+              },
+              {
+                "type": "string",
+                "const": "silent"
+              }
+            ]
+          },
+          "lines": {
+            "maxItems": 2,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 26,
+              "allOf": [
+                {
+                  "pattern": "^(?:[\\u0900-\\u097f ,?!….]|Wi-Fi)+$"
+                },
+                {
+                  "pattern": "[\\u0904-\\u0939]"
+                }
+              ]
+            }
+          },
+          "subtitles": {
+            "type": "boolean"
+          },
+          "effect": {
+            "type": "string",
+            "enum": [
+              "click",
+              "powerDown",
+              "none",
+              "sparkle",
+              "whoosh",
+              "pop"
+            ]
+          }
+        },
+        "required": [
+          "seconds",
+          "background",
+          "camera",
+          "actors",
+          "speaker",
+          "lines",
+          "subtitles",
+          "effect"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "speaker": {
+                  "const": "silent"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "lines": {
+                  "type": "array",
+                  "maxItems": 0
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "lines": {
+                  "type": "array",
+                  "minItems": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "anyOf": [
+                {
+                  "properties": {
+                    "speaker": {
+                      "const": "kittu"
+                    }
+                  }
+                },
+                {
+                  "properties": {
+                    "camera": {
+                      "type": "object",
+                      "properties": {
+                        "focus": {
+                          "const": "kittu"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "then": {
+              "properties": {
+                "actors": {
+                  "type": "array",
+                  "contains": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "const": "kittu"
+                      }
+                    }
+                  },
+                  "maxContains": 1
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "actors": {
+                  "type": "array",
+                  "contains": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "const": "kittu"
+                      }
+                    }
+                  },
+                  "maxContains": 1,
+                  "minContains": 0
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "anyOf": [
+                {
+                  "properties": {
+                    "speaker": {
+                      "const": "blanket"
+                    }
+                  }
+                },
+                {
+                  "properties": {
+                    "camera": {
+                      "type": "object",
+                      "properties": {
+                        "focus": {
+                          "const": "blanket"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "then": {
+              "properties": {
+                "actors": {
+                  "type": "array",
+                  "contains": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "const": "blanket"
+                      }
+                    }
+                  },
+                  "maxContains": 1
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "actors": {
+                  "type": "array",
+                  "contains": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "const": "blanket"
+                      }
+                    }
+                  },
+                  "maxContains": 1,
+                  "minContains": 0
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "anyOf": [
+                {
+                  "properties": {
+                    "speaker": {
+                      "const": "star"
+                    }
+                  }
+                },
+                {
+                  "properties": {
+                    "camera": {
+                      "type": "object",
+                      "properties": {
+                        "focus": {
+                          "const": "star"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "then": {
+              "properties": {
+                "actors": {
+                  "type": "array",
+                  "contains": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "const": "star"
+                      }
+                    }
+                  },
+                  "maxContains": 1
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "actors": {
+                  "type": "array",
+                  "contains": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "const": "star"
+                      }
+                    }
+                  },
+                  "maxContains": 1,
+                  "minContains": 0
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "anyOf": [
+                {
+                  "properties": {
+                    "speaker": {
+                      "const": "moon"
+                    }
+                  }
+                },
+                {
+                  "properties": {
+                    "camera": {
+                      "type": "object",
+                      "properties": {
+                        "focus": {
+                          "const": "moon"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "then": {
+              "properties": {
+                "actors": {
+                  "type": "array",
+                  "contains": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "const": "moon"
+                      }
+                    }
+                  },
+                  "maxContains": 1
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "actors": {
+                  "type": "array",
+                  "contains": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "const": "moon"
+                      }
+                    }
+                  },
+                  "maxContains": 1,
+                  "minContains": 0
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "anyOf": [
+                {
+                  "properties": {
+                    "speaker": {
+                      "const": "mummy"
+                    }
+                  }
+                },
+                {
+                  "properties": {
+                    "camera": {
+                      "type": "object",
+                      "properties": {
+                        "focus": {
+                          "const": "mummy"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "then": {
+              "properties": {
+                "actors": {
+                  "type": "array",
+                  "contains": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "const": "mummy"
+                      }
+                    }
+                  },
+                  "maxContains": 1
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "actors": {
+                  "type": "array",
+                  "contains": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "const": "mummy"
+                      }
+                    }
+                  },
+                  "maxContains": 1,
+                  "minContains": 0
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "version",
+    "title",
+    "showTitle",
+    "scenes"
+  ],
+  "additionalProperties": false,
+  "title": "Daily Hindi storyboard v1",
+  "$comment": "Also enforce 65536 bytes, strict UTF-8, no duplicate keys, maximum 60 seconds total and JS UTF-16 string limits with the trusted local validator."
+}
