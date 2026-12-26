@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "title": "किट्टू का नकली डॉक्टर",
+  "showTitle": false,
+  "scenes": [
+    {
+      "seconds": 4,
+      "background": "winterRoom",
+      "camera": {
+        "shot": "medium",
+        "focus": "kittu",
+        "move": "still"
+      },
+      "actors": [
+        {
+          "name": "kittu",
+          "action": "sneeze",
+          "mood": "worried",
+          "x": 150,
+          "y": 450,
+          "size": 0.8,
+          "look": "right"
+        },
+        {
+          "name": "blanket",
+          "action": "idle",
+          "mood": "curious",
+          "x": 350,
+          "y": 450,
+          "size": 0.8,
+          "look": "left"
+        }
+      ],
+      "speaker": "kittu",
+      "lines": [
+        "डॉक्टर साहब, ठंड लगी!"
+      ],
+      "subtitles": true,
+      "effect": "pop"
+    },
+    {
+      "seconds": 5,
+      "background": "winterRoom",
+      "camera": {
+        "shot": "medium",
+        "focus": "blanket",
+        "move": "still"
+      },
+      "actors": [
+        {
+          "name": "kittu",
+          "action": "idle",
+          "mood": "surprised",
+          "x": 150,
+          "y": 450,
+          "size": 0.8,
+          "look": "right"
+        },
+        {
+          "name": "blanket",
+          "action": "nod",
+          "mood": "happy",
+          "x": 350,
+          "y": 450,
+          "size": 0.8,
+          "look": "left"
+        }
+      ],
+      "speaker": "blanket",
+      "lines": [
+        "फीस में दो लड्डू लगेंगे!"
+      ],
+      "subtitles": true,
+      "effect": "none"
+    },
+    {
+      "seconds": 5,
+      "background": "winterRoom",
+      "camera": {
+        "shot": "medium",
+        "focus": "kittu",
+        "move": "still"
+      },
+      "actors": [
+        {
+          "name": "kittu",
+          "action": "nod",
+          "mood": "curious",
+          "x": 150,
+          "y": 450,
+          "size": 0.8,
+          "look": "right"
+        },
+        {
+          "name": "blanket",
+          "action": "idle",
+          "mood": "happy",
+          "x": 350,
+          "y": 450,
+          "size": 0.8,
+          "look": "left"
+        }
+      ],
+      "speaker": "kittu",
+      "lines": [
+        "दवा भी मिलेगी क्या?"
+      ],
+      "subtitles": true,
+      "effect": "none"
+    },
+    {
+      "seconds": 5,
+      "background": "winterRoom",
+      "camera": {
+        "shot": "medium",
+        "focus": "blanket",
+        "move": "still"
+      },
+      "actors": [
+        {
+          "name": "kittu",
+          "action": "idle",
+          "mood": "happy",
+          "x": 150,
+          "y": 450,
+          "size": 0.8,
+          "look": "right"
+        },
+        {
+          "name": "blanket",
+          "action": "sleep",
+          "mood": "sleepy",
+          "x": 350,
+          "y": 450,
+          "size": 0.8,
+          "look": "left"
+        }
+      ],
+      "speaker": "blanket",
+      "lines": [
+        "हाँ, दिन भर सोना है!"
+      ],
+      "subtitles": true,
+      "effect": "none"
+    },
+    {
+      "seconds": 5,
+      "background": "winterRoom",
+      "camera": {
+        "shot": "wide",
+        "focus": "mummy",
+        "move": "still"
+      },
+      "actors": [
+        {
+          "name": "kittu",
+          "action": "idle",
+          "mood": "surprised",
+          "x": 150,
+          "y": 450,
+          "size": 0.8,
+          "look": "right"
+        },
+        {
+          "name": "blanket",
+          "action": "idle",
+          "mood": "worried",
+          "x": 350,
+          "y": 450,
+          "size": 0.8,
+          "look": "left"
+        },
+        {
+          "name": "mummy",
+          "action": "wave",
+          "mood": "happy",
+          "x": 430,
+          "y": 450,
+          "size": 0.8,
+          "look": "left"
+        }
+      ],
+      "speaker": "mummy",
+      "lines": [
+        "डॉक्टर, पहले फीस वापस!"
+      ],
+      "subtitles": true,
+      "effect": "pop"
+    },
+    {
+      "seconds": 6,
+      "background": "winterRoom",
+      "camera": {
+        "shot": "wide",
+        "focus": "blanket",
+        "move": "still"
+      },
+      "actors": [
+        {
+          "name": "kittu",
+          "action": "laugh",
+          "mood": "happy",
+          "x": 150,
+          "y": 450,
+          "size": 0.8,
+          "look": "right"
+        },
+        {
+          "name": "blanket",
+          "action": "struggle",
+          "mood": "surprised",
+          "x": 350,
+          "y": 450,
+          "size": 0.8,
+          "look": "left"
+        },
+        {
+          "name": "mummy",
+          "action": "laugh",
+          "mood": "happy",
+          "x": 430,
+          "y": 450,
+          "size": 0.8,
+          "look": "left"
+        }
+      ],
+      "speaker": "blanket",
+      "lines": [
+        "अरे, मेरी याददाश्त गई!"
+      ],
+      "subtitles": true,
+      "effect": "whoosh"
+    }
+  ]
+}
