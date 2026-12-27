@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "title": "किट्टू का नया साल",
+  "showTitle": false,
+  "scenes": [
+    {
+      "seconds": 5,
+      "background": "winterRoom",
+      "camera": {
+        "shot": "medium",
+        "focus": "kittu",
+        "move": "still"
+      },
+      "actors": [
+        {
+          "name": "kittu",
+          "action": "jump",
+          "mood": "excited",
+          "x": 150,
+          "y": 445,
+          "size": 0.8,
+          "look": "right"
+        },
+        {
+          "name": "blanket",
+          "action": "idle",
+          "mood": "curious",
+          "x": 330,
+          "y": 445,
+          "size": 0.8,
+          "look": "left"
+        }
+      ],
+      "speaker": "kittu",
+      "lines": [
+        "नए साल से रोज कसरत!"
+      ],
+      "subtitles": true,
+      "effect": "pop"
+    },
+    {
+      "seconds": 5,
+      "background": "winterRoom",
+      "camera": {
+        "shot": "medium",
+        "focus": "blanket",
+        "move": "still"
+      },
+      "actors": [
+        {
+          "name": "kittu",
+          "action": "idle",
+          "mood": "surprised",
+          "x": 150,
+          "y": 445,
+          "size": 0.8,
+          "look": "right"
+        },
+        {
+          "name": "blanket",
+          "action": "nod",
+          "mood": "curious",
+          "x": 330,
+          "y": 445,
+          "size": 0.8,
+          "look": "left"
+        }
+      ],
+      "speaker": "blanket",
+      "lines": [
+        "आज से क्यों नहीं?"
+      ],
+      "subtitles": true,
+      "effect": "none"
+    },
+    {
+      "seconds": 5,
+      "background": "winterRoom",
+      "camera": {
+        "shot": "medium",
+        "focus": "kittu",
+        "move": "still"
+      },
+      "actors": [
+        {
+          "name": "kittu",
+          "action": "dance",
+          "mood": "happy",
+          "x": 150,
+          "y": 445,
+          "size": 0.8,
+          "look": "right"
+        },
+        {
+          "name": "blanket",
+          "action": "idle",
+          "mood": "curious",
+          "x": 330,
+          "y": 445,
+          "size": 0.8,
+          "look": "left"
+        }
+      ],
+      "speaker": "kittu",
+      "lines": [
+        "आज तो अभ्यास है!"
+      ],
+      "subtitles": true,
+      "effect": "whoosh"
+    },
+    {
+      "seconds": 5,
+      "background": "winterRoom",
+      "camera": {
+        "shot": "medium",
+        "focus": "blanket",
+        "move": "still"
+      },
+      "actors": [
+        {
+          "name": "kittu",
+          "action": "idle",
+          "mood": "happy",
+          "x": 150,
+          "y": 445,
+          "size": 0.8,
+          "look": "right"
+        },
+        {
+          "name": "blanket",
+          "action": "jump",
+          "mood": "excited",
+          "x": 330,
+          "y": 445,
+          "size": 0.8,
+          "look": "left"
+        }
+      ],
+      "speaker": "blanket",
+      "lines": [
+        "वाह, मैं भी करूँगा!"
+      ],
+      "subtitles": true,
+      "effect": "pop"
+    },
+    {
+      "seconds": 5,
+      "background": "winterRoom",
+      "camera": {
+        "shot": "medium",
+        "focus": "mummy",
+        "move": "still"
+      },
+      "actors": [
+        {
+          "name": "kittu",
+          "action": "idle",
+          "mood": "worried",
+          "x": 150,
+          "y": 445,
+          "size": 0.8,
+          "look": "right"
+        },
+        {
+          "name": "blanket",
+          "action": "idle",
+          "mood": "surprised",
+          "x": 330,
+          "y": 445,
+          "size": 0.8,
+          "look": "left"
+        },
+        {
+          "name": "mummy",
+          "action": "wave",
+          "mood": "happy",
+          "x": 440,
+          "y": 445,
+          "size": 0.8,
+          "look": "left"
+        }
+      ],
+      "speaker": "mummy",
+      "lines": [
+        "तो कमरा भी साफ करो!"
+      ],
+      "subtitles": true,
+      "effect": "none"
+    },
+    {
+      "seconds": 5,
+      "background": "winterRoom",
+      "camera": {
+        "shot": "medium",
+        "focus": "kittu",
+        "move": "still"
+      },
+      "actors": [
+        {
+          "name": "kittu",
+          "action": "sleep",
+          "mood": "sleepy",
+          "x": 150,
+          "y": 445,
+          "size": 0.8,
+          "look": "right"
+        },
+        {
+          "name": "blanket",
+          "action": "laugh",
+          "mood": "happy",
+          "x": 330,
+          "y": 445,
+          "size": 0.8,
+          "look": "left"
+        }
+      ],
+      "speaker": "kittu",
+      "lines": [
+        "नया साल कब आएगा?"
+      ],
+      "subtitles": true,
+      "effect": "pop"
+    }
+  ]
+}
